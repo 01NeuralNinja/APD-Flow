@@ -1,0 +1,11 @@
+# Install PyTorch CUDA wheels matching your system before installing this file.
+numpy>=1.24,<2
+opencv-python>=4.8
+Pillow>=10.0
+PyYAML>=6,<7
+pyiqa>=0.1.14,<0.1.16
+icecream>=2.1
+openai-clip>=1.0
+transformers>=4.37,<4.45
+accelerate>=0.30
+timm>=1.0

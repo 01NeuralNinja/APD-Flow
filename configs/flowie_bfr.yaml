@@ -1,0 +1,18 @@
+# APD-Flow post-training configuration for FlowIE-BFR.
+model: flowie_bfr
+source: external/FlowIE
+weights: weights/FlowIE
+hq: data/ffhq_train.txt
+rali: external/RALI
+adaface: external/AdaFace
+output: runs/flowie_bfr
+
+lr: 2.0e-6
+w: 0.25
+clip_range: 0.03
+trust_weight: 1.0
+batch: 2
+buffer: 16
+save_every: 100
+seed: 231
+workers: 2

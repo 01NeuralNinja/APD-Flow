@@ -1,0 +1,9 @@
+# Shared reward and degradation dependencies for post-training
+numpy>=1.24,<2
+transformers>=4.37,<4.45
+pyiqa>=0.1.14,<0.1.16
+scikit-learn>=1.3
+joblib>=1.3
+facexlib>=0.3.0
+lpips>=0.1.4
+scipy>=1.11

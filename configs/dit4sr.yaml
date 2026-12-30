@@ -1,0 +1,17 @@
+# APD-Flow post-training configuration for DiT4SR.
+model: dit4sr
+source: external/DiT4SR
+weights: weights/DiT4SR
+hq: data/div2k_train.txt
+rali: external/RALI
+output: runs/dit4sr
+
+lr: 2.0e-5
+w: 0.25
+clip_range: 0.03
+trust_weight: 1.0
+batch: 2
+buffer: 16
+save_every: 100
+seed: 231
+workers: 2

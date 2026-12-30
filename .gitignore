@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+data/
+datasets/
+weights/
+runs/
+outputs/
+external/
+envs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors

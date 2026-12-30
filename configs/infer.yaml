@@ -1,0 +1,16 @@
+# Default inference config: restores images without computing metrics.
+# Choose --model from the supported choices in apdflow/models.py.
+model: flowie_bfr
+source: external/FlowIE
+weights: weights/FlowIE
+checkpoint: weights/flowie_bfr.pt
+input: datasets/test/lq
+output: outputs/restored
+seed: 12345
+device: cuda
+
+# Optional metrics (empty by default).
+# Available: liqe, qalign, clip_sim, deg, lmd, clipiqa
+metrics: []
+# gt: datasets/test/gt
+# metrics_out: outputs/metrics.json
